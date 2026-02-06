@@ -1,0 +1,21 @@
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Optional local env files
+.env
+
+# Node (caso você use depois)
+node_modules/
+dist/
+build/
+
+# macOS
+.DS_Store
